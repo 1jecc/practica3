@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información de Países con API 🌐</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body onload="cargarListaPaises()"> 
+
+    <header>
+        <h1>Explorador Mundial con API</h1>
+        <p>Selecciona un país de la lista para ver sus datos principales.</p>
+    </header>
+
+    <main>
+        <section class="control-seccion">
+            <label for="pais-selector">Selecciona un país:</label>
+            
+            <select id="pais-selector" onchange="mostrarDetallePais(this.value)">
+                <option value="" disabled selected>Cargando países...</option>
+            </select>
+        </section>
+        
+        <section class="detalle-seccion">
+            <h2>Detalles del País</h2>
+            <div id="detalle-card" class="card">
+                <p>Selecciona un país para ver su información.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
